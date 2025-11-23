@@ -1,0 +1,16 @@
+<suite name="Capstone Test Suite">
+
+    <listeners>
+        <listener class-name="com.selenium.capStone.listeners.TestListener" />
+    </listeners>
+
+    <test name="Capstone Tests">
+        <classes>
+            <class name="com.selenium.capStone.tests.LoginTest" />
+            <class name="com.selenium.capStone.tests.LogoutTest" />
+            <class name="com.selenium.capStone.tests.SearchEmployeeTest" />
+             <class name="com.selenium.capStone.tests.LoginDDTTest" />
+        </classes>
+    </test>
+
+</suite>

@@ -1,0 +1,8 @@
+<extent>
+    <configuration>
+        <reportName>Capstone Automation Report</reportName>
+        <documentTitle>Automation Report</documentTitle>
+        <theme>standard</theme>
+        <encoding>UTF-8</encoding>
+    </configuration>
+</extent>
